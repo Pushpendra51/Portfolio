@@ -1,0 +1,10 @@
+{
+    "workbench.editorAssociations": {
+        "*.xlsx": "default",
+        "*.html": "workbench.editor.browser",
+        "*.parquet": "duckdb.dataFileViewer",
+        "*.csv": "duckdb.dataFileViewer",
+        "*.tsv": "duckdb.dataFileViewer"
+    },
+    "python-envs.defaultEnvManager": "ms-python.python:system"
+}
